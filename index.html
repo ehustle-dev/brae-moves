@@ -1,60 +1,265 @@
 <!doctype html>
-<html lang="en-AU" class="modern-sans" data-theme="coastal">
+<html lang="en-AU">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Brae Moves | Small moves, courier and event transport in Victoria</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brae Moves | Local &amp; Interstate Moving</title>
     <meta
       name="description"
-      content="Family owned moving, courier and event transport in Victoria, small jobs included. Free quotes, same-day when the diary allows. Call 0401 176 059."
+      content="Professional local and interstate moves with careful packing, furniture handling and clear quotes. Brae Moves - fast, reliable relocating done right."
     />
-    <link rel="canonical" href="https://ehustle-dev.github.io/brae-moves/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://ehustle-dev.github.io/brae-moves/" />
-    <meta property="og:title" content="Brae Moves | Small moves, courier and event transport in Victoria" />
-    <meta
-      property="og:description"
-      content="Family owned moving, courier and event transport in Victoria, small jobs included. Free quotes, same-day when the diary allows. Call 0401 176 059."
+    <link rel="icon" href="./images/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
     />
-    <meta property="og:image" content="https://ehustle-dev.github.io/brae-moves/images/social/og-image.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="./images/favicon/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32.png" />
-    <link rel="apple-touch-icon" href="./images/favicon/apple-touch-icon.png" />
-    <link rel="stylesheet" href="./fonts/modern-sans.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": ["MovingCompany", "LocalBusiness"],
-        "name": "Brae Moves",
-        "url": "https://ehustle-dev.github.io/brae-moves/",
-        "telephone": "+61401176059",
-        "email": "braemoves@protonmail.com",
-        "image": "https://ehustle-dev.github.io/brae-moves/images/social/og-image.png",
-        "logo": "https://ehustle-dev.github.io/brae-moves/images/logo/brae-badge.svg",
-        "areaServed": { "@type": "AdministrativeArea", "name": "Victoria, Australia" },
-        "openingHoursSpecification": {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
-        }
-      }
-    </script>
+    <link rel="stylesheet" href="./src/styles.css" />
   </head>
   <body class="home">
-    <a class="skip-link" href="#main">Skip to content</a>
-    {{> navs/nav-bar }}
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" aria-label="Brae Moves home">
+          <img class="brand-logo" src="./images/logo.png" alt="Brae Moves" width="220" height="90" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./" aria-current="page">Home</a>
+          <a href="./services.html">Services</a>
+          <a href="./about.html">About</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+        <a class="header-phone" href="tel:0401176059">0401 176 059</a>
+      </div>
+    </header>
 
-    <main id="main">
-      {{> heroes/hero-photo }}
-      {{> sections/services-grid }}
-      {{> sections/process-journey }}
-      {{> sections/about-split }}
-      {{> sections/service-areas }}
-      {{> sections/faq }}
-      {{> sections/cta-band }}
+    <main>
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="./images/hero-moving.jpg" alt="" width="1600" height="900" fetchpriority="high" />
+          <div class="hero-shade"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <h1>Moves that feel organised, not overwhelming.</h1>
+            <p>
+              Local and interstate relocating with careful packing, protected furniture and a crew that shows up on
+              time - so you can focus on the new place.
+            </p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="./contact.html">Get a free quote</a>
+              <a class="btn btn-ghost" href="tel:0401176059">Call 0401 176 059</a>
+            </div>
+          </div>
+
+          <div class="hero-form">
+            <h2>Quick quote</h2>
+            <p>Tell us the basics and we'll come back with clear pricing.</p>
+            <form class="form" name="hero-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="hero-quote" />
+              <p class="sr-only">
+                <label>Don't fill this out: <input name="bot-field" /></label>
+              </p>
+              <div class="form-row two">
+                <div class="field">
+                  <label for="hero-name">Name</label>
+                  <input id="hero-name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="hero-phone">Phone</label>
+                  <input id="hero-phone" name="phone" type="tel" autocomplete="tel" required />
+                </div>
+              </div>
+              <div class="form-row two">
+                <div class="field">
+                  <label for="hero-from">From suburb</label>
+                  <input id="hero-from" name="from" type="text" placeholder="e.g. Brunswick" required />
+                </div>
+                <div class="field">
+                  <label for="hero-to">To suburb</label>
+                  <input id="hero-to" name="to" type="text" placeholder="e.g. Geelong" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="hero-service">Move type</label>
+                <select id="hero-service" name="service">
+                  <option value="Local move">Local move</option>
+                  <option value="Interstate move">Interstate move</option>
+                  <option value="Packing">Packing help</option>
+                  <option value="Furniture only">Furniture only</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" type="submit">Request quote</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="container trust-row">
+          <article class="trust-card reveal">
+            <h3>Careful handling</h3>
+            <p>Blankets, wrap and proper lift technique on every job.</p>
+          </article>
+          <article class="trust-card reveal">
+            <h3>On-time crews</h3>
+            <p>Clear arrival windows and updates as we go.</p>
+          </article>
+          <article class="trust-card reveal">
+            <h3>Free quotes</h3>
+            <p>Honest pricing before anything is booked.</p>
+          </article>
+          <article class="trust-card reveal">
+            <h3>Local &amp; interstate</h3>
+            <p>Same reliable standard near or far.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="reveal">
+            <h2 class="section-title">Full-service relocating, without the chaos.</h2>
+            <p class="section-lead">
+              From studio apartments to family homes - we pack, protect, load and deliver so your belongings arrive
+              the way they left.
+            </p>
+            <div class="feature-grid">
+              <article class="feature">
+                <h3>Local moves</h3>
+                <p>Same-day and weekend shifts across Melbourne and Victoria.</p>
+              </article>
+              <article class="feature">
+                <h3>Interstate</h3>
+                <p>Longer hauls planned with secure loading and clear ETAs.</p>
+              </article>
+              <article class="feature">
+                <h3>Packing</h3>
+                <p>Full or partial packing with materials that actually protect.</p>
+              </article>
+              <article class="feature">
+                <h3>Furniture</h3>
+                <p>Single-item lifts, apartment moves and careful stair work.</p>
+              </article>
+            </div>
+            <div class="btn-group" style="margin-top: 1.5rem">
+              <a class="btn btn-dark" href="./services.html">See services</a>
+              <a class="btn btn-outline" href="./contact.html">Request a quote</a>
+            </div>
+          </div>
+          <div class="media-frame reveal">
+            <img
+              src="./images/local-moves.jpg"
+              alt="Movers loading wrapped furniture into a van"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+            <span class="badge">Professional crews</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section area-band">
+        <div class="container">
+          <h2 class="section-title">Three simple steps to moving day.</h2>
+          <p class="section-lead">No guesswork - we keep the plan clear from quote to unload.</p>
+          <div class="steps">
+            <article class="step reveal">
+              <h3>Tell us the move</h3>
+              <p>Share suburbs, date and roughly what you're moving - photos help.</p>
+            </article>
+            <article class="step reveal">
+              <h3>Get a clear quote</h3>
+              <p>We confirm crew size, truck and timing with transparent pricing.</p>
+            </article>
+            <article class="step reveal">
+              <h3>We get it done</h3>
+              <p>Pack, load, transport and place items where you want them.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split reverse">
+          <div class="reveal">
+            <h2 class="section-title">Victoria locals who go the distance.</h2>
+            <p class="section-lead">
+              Based in Victoria and ready for local jobs, courier runs and longer hauls - wherever the next chapter
+              is.
+            </p>
+            <ul class="area-list">
+              <li>Melbourne</li>
+              <li>Regional Victoria</li>
+              <li>Interstate</li>
+              <li>Same-day when available</li>
+            </ul>
+          </div>
+          <div class="media-frame reveal">
+            <img
+              src="./images/interstate.jpg"
+              alt="Moving truck on an Australian highway"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+            <span class="badge">We come to you</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight cta-band">
+        <div class="container">
+          <div>
+            <h2>Ready when you are.</h2>
+            <p>Free quotes by phone or form - local or interstate.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="tel:0401176059">0401 176 059</a>
+            <a class="btn btn-ghost" href="./contact.html">Contact form</a>
+          </div>
+        </div>
+      </section>
     </main>
 
-    {{> footers/footer-columns }}
-    <script type="module" src="/src/main.js"></script>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="./images/logo.png" alt="Brae Moves" width="200" height="80" />
+          </div>
+          <p>Local and interstate moving with careful crews and clear quotes.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <div class="footer-links">
+            <a href="./">Home</a>
+            <a href="./services.html">Services</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <div class="footer-contact">
+            <a href="tel:0401176059">0401 176 059</a>
+            <a href="mailto:braemoves@protonmail.com">braemoves@protonmail.com</a>
+            <span>Free quotes · Local &amp; interstate</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year></span> Brae Moves</span>
+        <span>Moving done properly</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>
