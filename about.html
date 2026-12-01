@@ -1,150 +1,182 @@
 <!doctype html>
-<html lang="en-AU" class="modern-sans" data-theme="coastal">
+<html lang="en-AU">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>About Brae Moves | Family owned moving in Victoria</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Brae Moves</title>
     <meta
       name="description"
-      content="Brae Moves is a family owned moving, courier and event transport business in Victoria. Free quotes, small jobs included. Call 0401 176 059."
+      content="Learn about Brae Moves - a professional moving team focused on careful handling, clear communication and stress-free relocating."
     />
-    <link rel="canonical" href="https://ehustle-dev.github.io/brae-moves/about.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://ehustle-dev.github.io/brae-moves/about.html" />
-    <meta property="og:title" content="About Brae Moves | Family owned moving in Victoria" />
-    <meta
-      property="og:description"
-      content="Brae Moves is a family owned moving, courier and event transport business in Victoria. Free quotes, small jobs included. Call 0401 176 059."
+    <link rel="icon" href="./images/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
     />
-    <meta property="og:image" content="https://ehustle-dev.github.io/brae-moves/images/social/og-image.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="./images/favicon/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32.png" />
-    <link rel="apple-touch-icon" href="./images/favicon/apple-touch-icon.png" />
-    <link rel="stylesheet" href="./fonts/modern-sans.css" />
+    <link rel="stylesheet" href="./src/styles.css" />
   </head>
-  <body class="home">
-    <a class="skip-link" href="#main">Skip to content</a>
-    {{> navs/nav-bar }}
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" aria-label="Brae Moves home">
+          <img class="brand-logo" src="./images/logo.png" alt="Brae Moves" width="220" height="90" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./">Home</a>
+          <a href="./services.html">Services</a>
+          <a href="./about.html" aria-current="page">About</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+        <a class="header-phone" href="tel:0401176059">0401 176 059</a>
+      </div>
+    </header>
 
-    <main id="main">
-      <section class="hero hero-photo" aria-label="Hero">
-        <div class="hero__media" aria-hidden="true">
-          <picture>
-            <source srcset="./images/photos/job-family.webp" type="image/webp">
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Built around careful moves and clear plans.</h1>
+          <p>
+            We're a moving team that treats your home like it's ours - protective wrapping, honest timelines and a
+            crew that communicates.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="reveal">
+            <h2 class="section-title">Less stress on moving day starts before it.</h2>
+            <p class="section-lead">
+              Good moves aren't luck. They're planning, the right truck, enough hands and a habit of protecting
+              furniture before it leaves the room.
+            </p>
+            <ul class="checklist">
+              <li>Quotes that match the real scope of the job</li>
+              <li>Crews briefed on access, stairs and fragile items</li>
+              <li>Blankets, wrap and secure truck packing as standard</li>
+              <li>Updates so you're never left wondering where things are</li>
+            </ul>
+          </div>
+          <div class="media-frame reveal">
             <img
-              src="./images/photos/job-family.jpg"
-              alt=""
-              width="1280"
-              height="1600"
-              fetchpriority="high"
-            >
-          </picture>
-        </div>
-        <div class="hero__scrim" aria-hidden="true"></div>
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <h1>Family owned, and it shows.</h1>
-            <p>We're a family business moving furniture, courier loads and event gear in Victoria, small jobs included.</p>
-            <div class="btn-row">
-              <a class="btn btn--ghost" href="tel:+61401176059">Call 0401 176 059</a>
-            </div>
-          </div>
-          {{> forms/quote-form-compact }}
-        </div>
-      </section>
-
-      <section class="section section--surface about-split" id="family">
-        <div class="container">
-          <div class="about-split__grid about-split__grid--flip">
-            <div class="about-split__media">
-              <picture>
-                <source srcset="./images/photos/job-couch.webp" type="image/webp">
-                <img
-                  src="./images/photos/job-couch.jpg"
-                  alt="Hands wrapping a three-seat couch in a blue quilted blanket on a brick front path in morning sun."
-                  width="1600"
-                  height="1200"
-                  loading="lazy"
-                >
-              </picture>
-            </div>
-            <div class="about-split__copy">
-              <h2>The family behind it</h2>
-              <p>Brae Moves is family owned. When you call, you talk to the people doing the job, and the quote comes from them too.</p>
-            </div>
+              src="./images/about-move.jpg"
+              alt="Couple settling into their new home after a move"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+            <span class="badge">New beginnings</span>
           </div>
         </div>
       </section>
 
-      <section class="section process-journey" id="how-we-work">
+      <section class="section area-band">
         <div class="container">
-          <div class="section__head section__head--center">
-            <h2>How we work</h2>
-            <p>Quote first, honest about size, clear on hours.</p>
-          </div>
-          <ol class="process-journey__track">
-            <li class="process-journey__step" data-reveal>
-              <div class="process-journey__num">1</div>
-              <div class="process-journey__motif" aria-hidden="true"></div>
-              <h3>Quote first</h3>
-              <p>You know what it costs before anything is booked.</p>
-            </li>
-            <li class="process-journey__step" data-reveal>
-              <div class="process-journey__num">2</div>
-              <div class="process-journey__motif" aria-hidden="true"></div>
-              <h3>Honest about size</h3>
-              <p>If a job needs more than you think, the quote says so. If it's one item, that's fine too.</p>
-            </li>
-            <li class="process-journey__step" data-reveal>
-              <div class="process-journey__num">3</div>
-              <div class="process-journey__motif" aria-hidden="true"></div>
-              <h3>Clear on hours</h3>
-              <p>Monday to Friday, business hours, and same day when the diary allows.</p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="section section--surface faq" id="faq">
-        <div class="container">
-          <div class="section__head">
-            <h2>Questions people ask</h2>
-          </div>
-          <div class="faq__list">
-            <details class="faq__item">
-              <summary>Is the quote free?</summary>
-              <p>Yes. Quotes are free, and nothing is booked until you say yes.</p>
-            </details>
-            <details class="faq__item">
-              <summary>Do you only do big moves?</summary>
-              <p>No. A room's worth or a few pieces get a quote too.</p>
-            </details>
-            <details class="faq__item">
-              <summary>What days do you move?</summary>
-              <p>Monday to Friday, during business hours.</p>
-            </details>
+          <h2 class="section-title">The Brae Moves standard.</h2>
+          <div class="feature-grid" style="margin-top: 1.75rem">
+            <article class="feature reveal">
+              <h3>Respect for your stuff</h3>
+              <p>We wrap, lift and place carefully - scuffs and rushed loading aren't part of the deal.</p>
+            </article>
+            <article class="feature reveal">
+              <h3>Straight talk</h3>
+              <p>Clear pricing, realistic timing and no last-minute surprises we could have flagged earlier.</p>
+            </article>
+            <article class="feature reveal">
+              <h3>Show-up reliability</h3>
+              <p>When we book a window, we honour it - because your keys, cleaners and day all depend on it.</p>
+            </article>
+            <article class="feature reveal">
+              <h3>Local heart</h3>
+              <p>Victoria-based and ready for local jobs or interstate runs when life takes you further.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="section section--tight cta-band" id="cta">
+      <section class="section">
+        <div class="container split reverse">
+          <div class="reveal">
+            <h2 class="section-title">Homes, rentals and everything in between.</h2>
+            <p class="section-lead">
+              Whether you're shifting suburbs, upgrading to a bigger place or sending furniture ahead interstate -
+              we tailor the crew and truck to the job.
+            </p>
+            <ul class="area-list">
+              <li>Owner-occupiers</li>
+              <li>Renters</li>
+              <li>Downsizers</li>
+              <li>Office pieces</li>
+            </ul>
+            <div class="btn-group" style="margin-top: 1.5rem">
+              <a class="btn btn-primary" href="./contact.html">Talk through your move</a>
+              <a class="btn btn-outline" href="./services.html">View services</a>
+            </div>
+          </div>
+          <div class="media-frame reveal">
+            <img
+              src="./images/packing.jpg"
+              alt="Organised packing materials ready for moving day"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+            <span class="badge">Prepared properly</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight cta-band">
         <div class="container">
-          <div class="cta-band__inner">
-            <div>
-              <h2 class="h2">Talk to us about your job</h2>
-              <p>Monday to Friday, business hours.</p>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn--primary" href="#quote">Get a free quote</a>
-              <a class="btn btn--ghost" href="tel:+61401176059">Call 0401 176 059</a>
-            </div>
+          <div>
+            <h2>Let's plan your next move.</h2>
+            <p>Free quote, clear plan, careful crew.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="./contact.html">Get a quote</a>
+            <a class="btn btn-ghost" href="tel:0401176059">0401 176 059</a>
           </div>
         </div>
       </section>
     </main>
 
-    {{> footers/footer-columns }}
-    <script type="module" src="/src/main.js"></script>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="./images/logo.png" alt="Brae Moves" width="200" height="80" />
+          </div>
+          <p>Local and interstate moving with careful crews and clear quotes.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <div class="footer-links">
+            <a href="./">Home</a>
+            <a href="./services.html">Services</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <div class="footer-contact">
+            <a href="tel:0401176059">0401 176 059</a>
+            <a href="mailto:braemoves@protonmail.com">braemoves@protonmail.com</a>
+            <span>Free quotes · Local &amp; interstate</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year></span> Brae Moves</span>
+        <span>Moving done properly</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>

@@ -8,4 +8,3 @@ dist
 .vite
 tmp-shots
 qa
-scripts/extract-copy.*

@@ -1,86 +1,86 @@
-import "./styles.css";
+const header = document.querySelector(".site-header");
+const toggle = document.querySelector(".nav-toggle");
+const nav = document.querySelector(".nav");
 
-document.documentElement.classList.add("js");
+const onScroll = () => {
+  if (!header) return;
+  header.classList.toggle("is-scrolled", window.scrollY > 20);
+};
 
-function initNavBar() {
-  const nav = document.querySelector("[data-nav-bar]");
-  if (!nav) return;
-  const toggle = nav.querySelector("[data-nav-toggle]");
-  const panel = nav.querySelector("#nav-bar-panel");
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
 
-  const setOpen = (open) => {
-    nav.classList.toggle("is-open", open);
-    if (toggle) {
-      toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    }
-  };
-
-  toggle?.addEventListener("click", () => {
-    setOpen(!nav.classList.contains("is-open"));
+if (toggle && nav) {
+  toggle.addEventListener("click", () => {
+    const open = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!open));
+    nav.classList.toggle("is-open", !open);
   });
 
-  panel?.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => setOpen(false));
-  });
-
-  const onScroll = () => {
-    nav.classList.toggle("is-stuck", window.scrollY > 24);
-  };
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
-}
-
-function initReveal() {
-  const items = document.querySelectorAll("[data-reveal]");
-  if (!items.length) return;
-
-  if (!("IntersectionObserver" in window)) {
-    items.forEach((el) => el.classList.add("is-visible"));
-    return;
-  }
-
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          io.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.15, rootMargin: "0px 0px -5% 0px" }
-  );
-
-  items.forEach((el) => io.observe(el));
-}
-
-function initForms() {
-  document.querySelectorAll("form").forEach((form) => {
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const company = form.querySelector('[name="company"]');
-      if (company && company.value) return;
-
-      form.classList.add("is-submitted");
-      const btn = form.querySelector('button[type="submit"]');
-      if (btn && !btn.dataset.originalText) {
-        btn.dataset.originalText = btn.textContent || "";
-        btn.textContent = "Thanks. We'll come back to you with a quote.";
-        btn.disabled = true;
-      }
+  nav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      toggle.setAttribute("aria-expanded", "false");
+      nav.classList.remove("is-open");
     });
   });
 }
 
-function initYear() {
-  const year = String(new Date().getFullYear());
-  document.querySelectorAll("[data-year]").forEach((el) => {
-    el.textContent = year;
-  });
+const reveals = document.querySelectorAll(".reveal");
+if (reveals.length && "IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15, rootMargin: "0px 0px -8% 0px" }
+  );
+  reveals.forEach((el) => observer.observe(el));
+} else {
+  reveals.forEach((el) => el.classList.add("is-visible"));
 }
 
-initNavBar();
-initReveal();
-initForms();
-initYear();
+document.querySelectorAll("[data-year]").forEach((el) => {
+  el.textContent = String(new Date().getFullYear());
+});
+
+const forms = document.querySelectorAll("form[name='contact'], form[name='hero-quote']");
+
+forms.forEach((form) => {
+  const status = form.querySelector(".form-status");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (status) {
+      status.textContent = "Sending…";
+      status.className = "form-status";
+    }
+
+    const data = new FormData(form);
+
+    try {
+      const response = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(data).toString(),
+      });
+
+      if (!response.ok) throw new Error("Request failed");
+
+      form.reset();
+      if (status) {
+        status.textContent = "Thanks - we'll get back to you soon.";
+        status.className = "form-status ok";
+      }
+    } catch {
+      if (status) {
+        status.textContent =
+          "Couldn't send right now. Call 0401 176 059 or email braemoves@protonmail.com.";
+        status.className = "form-status err";
+      }
+    }
+  });
+});
