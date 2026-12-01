@@ -1,0 +1,42 @@
+﻿<form class="form quote-form-compact" id="quote" name="contact" novalidate>
+  <p class="quote-form-compact__title">Get a free quote</p>
+  <div class="form__field">
+    <label for="quote-service">What is it?</label>
+    <select id="quote-service" name="service" required>
+      <option value="">Choose one</option>
+      <option>Small move or pickup</option>
+      <option>House or apartment move</option>
+      <option>Courier</option>
+      <option>Event transport</option>
+      <option>Wedding transport</option>
+      <option>Not sure</option>
+    </select>
+  </div>
+  <div class="form__field">
+    <label for="quote-from">From (suburb)</label>
+    <input id="quote-from" name="from" type="text" required placeholder="e.g. Carnegie" autocomplete="address-level2">
+  </div>
+  <div class="form__field">
+    <label for="quote-to">To (suburb)</label>
+    <input id="quote-to" name="to" type="text" required placeholder="e.g. Oakleigh" autocomplete="address-level2">
+  </div>
+  <div class="form__field">
+    <label for="quote-name">Your name</label>
+    <input id="quote-name" name="name" type="text" autocomplete="name" required placeholder=" ">
+  </div>
+  <div class="form__field">
+    <label for="quote-phone">Phone</label>
+    <input id="quote-phone" name="phone" type="tel" autocomplete="tel" required placeholder="04xx xxx xxx">
+  </div>
+  <div class="form__field">
+    <label for="quote-message">What's moving?</label>
+    <textarea id="quote-message" name="message" rows="2" required placeholder="e.g. a three-seat couch and a coffee table"></textarea>
+    <p class="form__hint">Free quote. Nothing is booked until you say yes.</p>
+  </div>
+  <div class="honeypot" aria-hidden="true">
+    <label for="quote-company">Leave this empty</label>
+    <input id="quote-company" name="company" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <button class="btn btn--primary" type="submit">Get my free quote</button>
+</form>
+

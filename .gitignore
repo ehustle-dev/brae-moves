@@ -3,3 +3,9 @@ dist
 .netlify
 .DS_Store
 *.local
+*.log
+.cache
+.vite
+tmp-shots
+qa
+scripts/extract-copy.*

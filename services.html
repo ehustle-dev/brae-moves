@@ -1,169 +1,252 @@
 <!doctype html>
-<html lang="en-AU">
+<html lang="en-AU" class="modern-sans" data-theme="coastal">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Services | Brae Moves</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What we move | Moving, courier, events and weddings | Brae Moves</title>
     <meta
       name="description"
-      content="Victoria moving, courier, event and wedding transport from Brae Moves. Same-day service and free quotes."
+      content="Small moves and pickups, house and apartment moves, courier runs, and event and wedding hire gear in Victoria. Free quotes from a family owned business."
     />
-    <link rel="icon" href="./images/logo.png" type="image/png" />
+    <link rel="canonical" href="https://ehustle-dev.github.io/brae-moves/services.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ehustle-dev.github.io/brae-moves/services.html" />
+    <meta property="og:title" content="What we move | Moving, courier, events and weddings | Brae Moves" />
+    <meta
+      property="og:description"
+      content="Small moves and pickups, house and apartment moves, courier runs, and event and wedding hire gear in Victoria. Free quotes from a family owned business."
+    />
+    <meta property="og:image" content="https://ehustle-dev.github.io/brae-moves/images/social/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./images/favicon/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32.png" />
+    <link rel="apple-touch-icon" href="./images/favicon/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./fonts/modern-sans.css" />
   </head>
-  <body>
-    <header class="site-header">
-      <div class="header-inner">
-        <a href="./" aria-label="Brae Moves home">
-          <img class="brand-logo" src="./images/logo.png" alt="Brae Moves" width="160" height="90" />
-        </a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-        <nav class="nav" id="site-nav" aria-label="Primary">
-          <a href="./">Home</a>
-          <a href="./services.html" aria-current="page">Services</a>
-          <a href="./contact.html">Contact Us</a>
-        </nav>
-        <a class="header-phone" href="tel:0401176059">0401 176 059</a>
-      </div>
-    </header>
+  <body class="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    {{> navs/nav-bar }}
 
-    <main>
-      <section class="page-hero">
-        <div class="container">
-          <p class="eyebrow">Services</p>
-          <h1>Transport that keeps pace.</h1>
-          <p>
-            Removals, courier, events and weddings - family-owned and statewide across Victoria, with same-day
-            options when you need them.
-          </p>
+    <main id="main">
+      <section class="hero hero-photo" aria-label="Hero">
+        <div class="hero__media" aria-hidden="true">
+          <picture>
+            <source srcset="./images/photos/job-apartment.webp" type="image/webp">
+            <img
+              src="./images/photos/job-apartment.jpg"
+              alt=""
+              width="1600"
+              height="1067"
+              fetchpriority="high"
+            >
+          </picture>
+        </div>
+        <div class="hero__scrim" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <h1>What we move, sized to the job.</h1>
+            <p>From one couch to a small home or a load of event hire gear, every job starts with a free quote.</p>
+            <div class="btn-row">
+              <a class="btn btn--ghost" href="tel:+61401176059">Call 0401 176 059</a>
+            </div>
+          </div>
+          {{> forms/quote-form-compact }}
         </div>
       </section>
 
-      <article class="service-block" id="moving">
-        <div class="container split">
-          <div class="reveal">
-            <p class="eyebrow">01</p>
-            <h2 class="section-title">Moving</h2>
-            <div class="pill-row">
-              <span class="pill accent">Removals</span>
-              <span class="pill">Home &amp; office</span>
-            </div>
-            <p class="section-lead">
-              Full and partial moves with careful packing support, loading and unload - local or long-distance in
-              Victoria.
-            </p>
-            <ul class="checklist">
-              <li>House and apartment moves</li>
-              <li>Office and small business relocates</li>
-              <li>Furniture and fragile item care</li>
-              <li>Free quotes before booking</li>
-            </ul>
-          </div>
-          <div class="media-frame reveal">
-            <img src="./images/moving-boxes.jpg" alt="Moving boxes stacked for a house move" width="1200" height="800" loading="lazy" />
-            <span class="badge">Moving</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="service-block" id="courier">
-        <div class="container split reverse">
-          <div class="reveal">
-            <p class="eyebrow">02</p>
-            <h2 class="section-title">Courier</h2>
-            <div class="pill-row">
-              <span class="pill accent">Same-day</span>
-              <span class="pill">Statewide</span>
-            </div>
-            <p class="section-lead">
-              Point-to-point courier for parcels, documents and time-sensitive freight across Victoria.
-            </p>
-            <ul class="checklist">
-              <li>Same-day runs where schedules allow</li>
-              <li>Metro and regional drop-offs</li>
-              <li>Business and personal deliveries</li>
-            </ul>
-          </div>
-          <div class="media-frame reveal">
-            <img src="./images/courier.jpg" alt="Courier vehicle for statewide deliveries" width="1200" height="800" loading="lazy" />
-            <span class="badge">Courier</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="service-block" id="events">
-        <div class="container split">
-          <div class="reveal">
-            <p class="eyebrow">03</p>
-            <h2 class="section-title">Events &amp; weddings</h2>
-            <div class="pill-row">
-              <span class="pill accent">Events</span>
-              <span class="pill">Weddings</span>
-            </div>
-            <p class="section-lead">
-              On-time logistics for venues - décor, hire furniture, gifts and gear that can’t run late.
-            </p>
-            <ul class="checklist">
-              <li>Venue drop-off and pickup</li>
-              <li>Wedding-day timing coordination</li>
-              <li>Event bump-in / bump-out support</li>
-            </ul>
-            <div class="btn-group" style="margin-top: 1.5rem">
-              <a class="btn btn-primary" href="tel:0401176059">Call now</a>
-              <a class="btn btn-outline" href="./contact.html">Get a quote</a>
-            </div>
-          </div>
-          <div class="media-frame reveal">
-            <img src="./images/wedding.jpg" alt="Wedding celebration setup" width="1200" height="800" loading="lazy" />
-            <span class="badge">Events</span>
-          </div>
-        </div>
-      </article>
-
-      <section class="section-tight cta-band">
+      <section class="section section--surface-2" id="by-size">
         <div class="container">
-          <div>
-            <h2>Need a quote today?</h2>
-            <p>Mon-Fri business hours - call or send the form.</p>
+          <div class="section__head">
+            <h2>What to tell us for each size</h2>
+            <p>Most quotes start here. Pick the closest size and we'll ask the rest.</p>
           </div>
-          <div class="btn-group">
-            <a class="btn btn-ghost" href="tel:0401176059">0401 176 059</a>
-            <a class="btn btn-ghost" href="./contact.html">Contact us</a>
+          <ul class="size-grid">
+            <li class="size-grid__card" data-reveal>
+              <h3>One item</h3>
+              <ul>
+                <li>A photo of the item</li>
+                <li>The two suburbs</li>
+                <li>Stairs or a lift</li>
+                <li>When you need it</li>
+              </ul>
+            </li>
+            <li class="size-grid__card" data-reveal>
+              <h3>A few items</h3>
+              <ul>
+                <li>A list of the pieces</li>
+                <li>The two suburbs</li>
+                <li>Stairs or a lift</li>
+                <li>When you need it</li>
+              </ul>
+            </li>
+            <li class="size-grid__card" data-reveal>
+              <h3>A room's worth</h3>
+              <ul>
+                <li>The room, and what's in it</li>
+                <li>Stairs or a lift at either end</li>
+                <li>Parking at either end</li>
+                <li>When you need it</li>
+              </ul>
+            </li>
+            <li class="size-grid__card" data-reveal>
+              <h3>A small home</h3>
+              <ul>
+                <li>How many rooms</li>
+                <li>Stairs or a lift at either end</li>
+                <li>Parking at either end</li>
+                <li>Your moving date</li>
+              </ul>
+            </li>
+            <li class="size-grid__card" data-reveal>
+              <h3>Event or wedding gear</h3>
+              <ul>
+                <li>The date</li>
+                <li>Where it's going</li>
+                <li>Access times to drop off and collect</li>
+                <li>A contact on the day</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section about-split" id="small-moves">
+        <div class="container">
+          <div class="about-split__grid">
+            <div class="about-split__media">
+              <picture>
+                <source srcset="./images/photos/job-couch.webp" type="image/webp">
+                <img
+                  src="./images/photos/job-couch.jpg"
+                  alt="Hands wrapping a three-seat couch in a blue quilted blanket on a brick front path in morning sun."
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
+                >
+              </picture>
+            </div>
+            <div class="about-split__copy">
+              <h2>Small moves and pickups</h2>
+              <p>One bulky item or a few pieces that won't fit in a car. Tell us what it is and where it's going.</p>
+              <p><a class="btn btn--dark" href="#quote">Get a free quote</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--surface about-split" id="moving">
+        <div class="container">
+          <div class="about-split__grid about-split__grid--flip">
+            <div class="about-split__media">
+              <picture>
+                <source srcset="./images/photos/job-armchair-door.webp" type="image/webp">
+                <img
+                  src="./images/photos/job-armchair-door.jpg"
+                  alt="A blanket-wrapped armchair on a flat trolley at a front door with the screen door open."
+                  width="1280"
+                  height="1600"
+                  loading="lazy"
+                >
+              </picture>
+            </div>
+            <div class="about-split__copy">
+              <h2>House and apartment moves</h2>
+              <p>Flats and small homes, quoted on what's actually moving. Stairs, lifts and parking go in the quote.</p>
+              <p><a class="btn btn--dark" href="#quote">Get a free quote</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-split" id="courier">
+        <div class="container">
+          <div class="about-split__grid">
+            <div class="about-split__media">
+              <picture>
+                <source srcset="./images/photos/job-courier.webp" type="image/webp">
+                <img
+                  src="./images/photos/job-courier.jpg"
+                  alt="Hands passing a blanket-wrapped bedside table over a front gate."
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
+                >
+              </picture>
+            </div>
+            <div class="about-split__copy">
+              <h2>Courier</h2>
+              <p>Point to point runs around Melbourne and further across Victoria. Same day when the diary allows.</p>
+              <p><a class="btn btn--dark" href="#quote">Get a free quote</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--surface about-split" id="events">
+        <div class="container">
+          <div class="about-split__grid about-split__grid--flip">
+            <div class="about-split__media">
+              <picture>
+                <source srcset="./images/photos/job-event-chairs.webp" type="image/webp">
+                <img
+                  src="./images/photos/job-event-chairs.jpg"
+                  alt="Stacks of white hire chairs and a wrapped trestle table wheeled through a hall doorway in early light."
+                  width="1600"
+                  height="1067"
+                  loading="lazy"
+                >
+              </picture>
+            </div>
+            <div class="about-split__copy">
+              <h2>Events</h2>
+              <p>Hire gear and furniture delivered before the event and collected after it, on weekdays.</p>
+              <p><a class="btn btn--dark" href="#quote">Get a free quote</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-split" id="weddings">
+        <div class="container">
+          <div class="about-split__grid">
+            <div class="about-split__media">
+              <picture>
+                <source srcset="./images/photos/job-wedding-arbour.webp" type="image/webp">
+                <img
+                  src="./images/photos/job-wedding-arbour.jpg"
+                  alt="A timber arbour and boxed table centrepieces wrapped in blue blankets on a dolly at a garden gate."
+                  width="1600"
+                  height="1067"
+                  loading="lazy"
+                >
+              </picture>
+            </div>
+            <div class="about-split__copy">
+              <h2>Weddings</h2>
+              <p>Wedding hire items delivered and collected on weekdays, so they're there before the day.</p>
+              <p><a class="btn btn--dark" href="#quote">Get a free quote</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight cta-band" id="cta">
+        <div class="container">
+          <div class="cta-band__inner">
+            <div>
+              <h2 class="h2">Not sure which one it is?</h2>
+              <p>Send the form and we'll work it out.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="#quote">Get a free quote</a>
+              <a class="btn btn--ghost" href="tel:+61401176059">Call 0401 176 059</a>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-grid">
-        <div>
-          <img class="footer-logo" src="./images/logo.png" alt="Brae Moves" width="200" height="110" />
-          <p>Moving, courier, events and weddings across Victoria.</p>
-        </div>
-        <div>
-          <h3>Pages</h3>
-          <div class="footer-links">
-            <a href="./">Home</a>
-            <a href="./services.html">Services</a>
-            <a href="./contact.html">Contact Us</a>
-          </div>
-        </div>
-        <div>
-          <h3>Contact</h3>
-          <div class="footer-contact">
-            <a href="tel:0401176059">0401 176 059</a>
-            <a href="mailto:braemoves@protonmail.com">braemoves@protonmail.com</a>
-            <span>Mon-Fri · Free quotes</span>
-          </div>
-        </div>
-      </div>
-      <div class="container footer-bottom">
-        <span>© <span data-year></span> Brae Moves</span>
-        <span>Family owned · Victoria</span>
-      </div>
-    </footer>
-
-    <script type="module" src="./src/main.js"></script>
+    {{> footers/footer-columns }}
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-AU" class="modern-sans" data-theme="coastal">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Brae Moves | Family owned moving in Victoria</title>
+    <meta
+      name="description"
+      content="Brae Moves is a family owned moving, courier and event transport business in Victoria. Free quotes, small jobs included. Call 0401 176 059."
+    />
+    <link rel="canonical" href="https://ehustle-dev.github.io/brae-moves/about.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ehustle-dev.github.io/brae-moves/about.html" />
+    <meta property="og:title" content="About Brae Moves | Family owned moving in Victoria" />
+    <meta
+      property="og:description"
+      content="Brae Moves is a family owned moving, courier and event transport business in Victoria. Free quotes, small jobs included. Call 0401 176 059."
+    />
+    <meta property="og:image" content="https://ehustle-dev.github.io/brae-moves/images/social/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./images/favicon/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32.png" />
+    <link rel="apple-touch-icon" href="./images/favicon/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./fonts/modern-sans.css" />
+  </head>
+  <body class="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    {{> navs/nav-bar }}
+
+    <main id="main">
+      <section class="hero hero-photo" aria-label="Hero">
+        <div class="hero__media" aria-hidden="true">
+          <picture>
+            <source srcset="./images/photos/job-family.webp" type="image/webp">
+            <img
+              src="./images/photos/job-family.jpg"
+              alt=""
+              width="1280"
+              height="1600"
+              fetchpriority="high"
+            >
+          </picture>
+        </div>
+        <div class="hero__scrim" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <h1>Family owned, and it shows.</h1>
+            <p>We're a family business moving furniture, courier loads and event gear in Victoria, small jobs included.</p>
+            <div class="btn-row">
+              <a class="btn btn--ghost" href="tel:+61401176059">Call 0401 176 059</a>
+            </div>
+          </div>
+          {{> forms/quote-form-compact }}
+        </div>
+      </section>
+
+      <section class="section section--surface about-split" id="family">
+        <div class="container">
+          <div class="about-split__grid about-split__grid--flip">
+            <div class="about-split__media">
+              <picture>
+                <source srcset="./images/photos/job-couch.webp" type="image/webp">
+                <img
+                  src="./images/photos/job-couch.jpg"
+                  alt="Hands wrapping a three-seat couch in a blue quilted blanket on a brick front path in morning sun."
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
+                >
+              </picture>
+            </div>
+            <div class="about-split__copy">
+              <h2>The family behind it</h2>
+              <p>Brae Moves is family owned. When you call, you talk to the people doing the job, and the quote comes from them too.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process-journey" id="how-we-work">
+        <div class="container">
+          <div class="section__head section__head--center">
+            <h2>How we work</h2>
+            <p>Quote first, honest about size, clear on hours.</p>
+          </div>
+          <ol class="process-journey__track">
+            <li class="process-journey__step" data-reveal>
+              <div class="process-journey__num">1</div>
+              <div class="process-journey__motif" aria-hidden="true"></div>
+              <h3>Quote first</h3>
+              <p>You know what it costs before anything is booked.</p>
+            </li>
+            <li class="process-journey__step" data-reveal>
+              <div class="process-journey__num">2</div>
+              <div class="process-journey__motif" aria-hidden="true"></div>
+              <h3>Honest about size</h3>
+              <p>If a job needs more than you think, the quote says so. If it's one item, that's fine too.</p>
+            </li>
+            <li class="process-journey__step" data-reveal>
+              <div class="process-journey__num">3</div>
+              <div class="process-journey__motif" aria-hidden="true"></div>
+              <h3>Clear on hours</h3>
+              <p>Monday to Friday, business hours, and same day when the diary allows.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--surface faq" id="faq">
+        <div class="container">
+          <div class="section__head">
+            <h2>Questions people ask</h2>
+          </div>
+          <div class="faq__list">
+            <details class="faq__item">
+              <summary>Is the quote free?</summary>
+              <p>Yes. Quotes are free, and nothing is booked until you say yes.</p>
+            </details>
+            <details class="faq__item">
+              <summary>Do you only do big moves?</summary>
+              <p>No. A room's worth or a few pieces get a quote too.</p>
+            </details>
+            <details class="faq__item">
+              <summary>What days do you move?</summary>
+              <p>Monday to Friday, during business hours.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight cta-band" id="cta">
+        <div class="container">
+          <div class="cta-band__inner">
+            <div>
+              <h2 class="h2">Talk to us about your job</h2>
+              <p>Monday to Friday, business hours.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="#quote">Get a free quote</a>
+              <a class="btn btn--ghost" href="tel:+61401176059">Call 0401 176 059</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    {{> footers/footer-columns }}
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
